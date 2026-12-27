@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Oleg A.'s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 105, Total Commits  : 4930, Total PRs: 1077, Total Issues: 865, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 105, Total Commits  : 4931, Total PRs: 1077, Total Issues: 865, Contributed to (last year): 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 30.45187799838474;
+        stroke-dashoffset: 30.450925891544134;
       }
     }
   
